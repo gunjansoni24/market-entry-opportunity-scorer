@@ -1,4 +1,4 @@
-# Market Entry Opportunity Scorer
+# Global Market Expansion Scorecard
 
 A SQL-driven ranking of 20 candidate markets for global markets/investment-bank
 expansion, built around a Nomura Global Markets framing. Replaces a qualitative
