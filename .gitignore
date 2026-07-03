@@ -1,0 +1,10 @@
+# Generated database (rebuild with scripts/build_db.py)
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
