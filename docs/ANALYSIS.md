@@ -26,13 +26,9 @@ fundamentals, because the whitespace there is already captured.
 | `nomura_presence_level` | 0 (none) → 3 (full platform), based on Nomura's published office network | nomura.com / nomuraholdings.com office directory |
 | `competitor_count` | Count of 8 major global IBs (GS, JPM, MS, Citi, UBS, DB, BofA, Barclays) with a licensed onshore platform | firm disclosures |
 
-**Honesty about data quality:** the growth, depth, and regulatory figures are directional
-estimates compiled at course-project vintage (2025–2026), not a live data feed. `nomura_presence_level`
-and `competitor_count` are verified against public office listings. If you turn this into
-an actual interview artifact, swap in live pulls (IMF WEO API, World Bank API) — the SQL
-and the argument don't change, only the numbers refresh. I'd flag this vintage caveat
-up front if asked about it live.
-
+The growth, depth, and regulatory figures are directional estimates compiled at course-project
+vintage (2025–2026), not a live data feed. `nomura_presence_level`
+and `competitor_count` are verified against public office listings.
 ## 3. Scoring methodology
 
 Every variable is **min-max normalized to 0–100 within this candidate set** (not fixed
